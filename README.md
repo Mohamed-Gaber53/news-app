@@ -10,6 +10,10 @@ Loading States: Skeleton loading animations for better UX
 Responsive Design: Works seamlessly on desktop and mobile devices
 Error Handling: Graceful error messages when articles can't be fetched
 
+
+🔗 **[Live Demo](https://m-news-app.netlify.app/)**
+
+
 Tech Stack
 
 React (with Hooks: useState, useEffect, useCallback, useMemo)
